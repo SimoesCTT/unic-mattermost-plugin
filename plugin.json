@@ -1,0 +1,46 @@
+{
+  "id": "com.simoesctt.unic",
+  "name": "UniC",
+  "description": "Run Uni language snippets in-channel via a configured UniC binary. Disabled by default; admin opt-in.",
+  "homepage_url": "https://github.com/SimoesCTT/unic-mattermost-plugin",
+  "support_url": "https://github.com/SimoesCTT/unic-mattermost-plugin/issues",
+  "icon_path": "assets/icon.svg",
+  "version": "0.1.0",
+  "min_server_version": "9.0.0",
+  "server": {
+    "executables": {
+      "linux-amd64": "server/plugin-linux-amd64",
+      "linux-arm64": "server/plugin-linux-arm64"
+    }
+  },
+  "settings_schema": {
+    "header": "UniC settings. Changes apply without restart.",
+    "footer": "By SimoesCTT. Support: amexsimoes@gmail.com",
+    "settings": [
+      {
+        "key": "EnableRun",
+        "display_name": "Enable snippet execution",
+        "type": "bool",
+        "help_text": "Master switch. Snippets run as the Mattermost server user; only enable on trusted servers.",
+        "placeholder": "",
+        "default": false
+      },
+      {
+        "key": "UnicBinaryPath",
+        "display_name": "unic binary path",
+        "type": "text",
+        "help_text": "Absolute path to the unic binary on the Mattermost server host, e.g. /usr/local/bin/unic.",
+        "placeholder": "",
+        "default": ""
+      },
+      {
+        "key": "TimeoutSeconds",
+        "display_name": "Timeout seconds",
+        "type": "number",
+        "help_text": "Hard execution timeout per snippet (capped at 30).",
+        "placeholder": "",
+        "default": 5
+      }
+    ]
+  }
+}
