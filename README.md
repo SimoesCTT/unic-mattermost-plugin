@@ -46,6 +46,13 @@ ideally with Mattermost itself in a container or under a dedicated
 unprivileged user. If the binary is absent, commands fail with a clear error
 and nothing runs.
 
+## Original package
+
+The original full product is [UniC](https://github.com/SimoesCTT/UniC) — the
+pure-Rust, std-only compiler for the Uni language with VM, C, JS, Python, Rust,
+WASM and x86-64 back ends. Ready-to-use Linux build:
+[Buy on Payhip](https://payhip.com/b/OZlFm).
+
 ## Build from source
 
 ```
